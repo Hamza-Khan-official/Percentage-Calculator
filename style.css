@@ -1,0 +1,48 @@
+body {
+    background: #e9ecef;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.main-wrapper {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ui-card {
+    width: 380px;
+    border: 2px solid #ccc;
+    background: #ffffff;
+}
+
+.form-control {
+    padding: 12px;
+    font-size: 16px;
+}
+
+label {
+    font-size: 15px;
+}
+
+textarea {
+    resize: none;
+}
+
+
+.btn-filter {
+    background: #1133f3;
+    color: white;
+    border: none;
+    padding: 12px 40px;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 1rem;
+    margin-top: 20px;
+    transition: transform 0.2s ease;
+}
+
+.btn-filter:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+}

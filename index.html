@@ -1,12 +1,83 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Percentage Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
+
 <body>
-    <h1>Percentage Calulator</h1>
-    
+
+    <div class="main-wrapper">
+
+        <div class="card shadow-lg p-4 rounded-4 ui-card">
+
+            <h3 class="text-center mb-4 fw-bold">Percentage Calculator</h3>
+
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Enter Name</label>
+                <input id="input_name" type="text" class="form-control rounded-3" placeholder="Username" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Enter Subjects Marks</label>
+
+                <div class="row g-2">
+                    <div class="col-4">
+                        <input id="sub1" type="number" class="form-control rounded-3" placeholder="Sub 1" required>
+                    </div>
+
+                    <div class="col-4">
+                        <input id="sub2" type="number" class="form-control rounded-3" placeholder="Sub 2"
+                        required>
+                    </div>
+
+                    <div class="col-4">
+                        <input id="sub3" type="number" class="form-control rounded-3" placeholder="Sub 3"
+                        required>
+                    </div>
+
+                    <div class="col-4">
+                        <input id="sub4" type="number" class="form-control rounded-3" placeholder="Sub 4"
+                        required>
+                    </div>
+
+                    <div class="col-4">
+                        <input id="sub5" type="number" class="form-control rounded-3" placeholder="Sub 5"
+                        required>
+                    </div>
+                </div>
+            </div>
+
+
+            <div>
+                <button type="button" class="btn btn-primary w-100 rounded-5" onclick="check()">Check</button>
+            </div>
+            <br>
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Result</label>
+                <textarea class="form-control rounded-3" rows="3" id="result"></textarea>
+            </div>
+
+            <div class="m-auto">
+                 <button class="btn-filter" onclick="resetFilters()">Reset Filters</button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <script src="app.js"></script>
+
 </body>
+
 </html>
